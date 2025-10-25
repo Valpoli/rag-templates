@@ -1,0 +1,69 @@
+# --- Python environment ---
+.venv/
+env/
+.env
+venv/
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+
+# --- Streamlit cache ---
+.streamlit/
+
+# --- uv & lock files ---
+.uv/
+uv.lock
+
+# --- Ruff cache ---
+.ruff_cache/
+
+# --- Pre-commit ---
+.pre-commit-config.yaml
+.pre-commit-hooks.yaml
+
+# --- Temporary and log files ---
+*.log
+*.tmp
+*.bak
+
+# --- Local vector store / embeddings data ---
+*.db
+*.faiss
+*.pkl
+*.npy
+*.npz
+*.jsonl
+
+# --- Auto-generated folders ---
+.cache/
+outputs/
+checkpoints/
+
+# --- Docker related ---
+**/qdrant_data/
+**/qdrant_storage/
+docker-compose.override.yml
+
+# --- Large local documents (optional) ---
+documents/*.pdf
+documents/*.txt
+documents/*.jpg
+documents/*.png
+!documents/.gitkeep  # keep empty folder if needed
+
+# --- System files ---
+.DS_Store
+Thumbs.db
+
+# --- IDE / editor files ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*.code-workspace
+
+# --- Misc ---
+*.egg-info/
+build/
+dist/
